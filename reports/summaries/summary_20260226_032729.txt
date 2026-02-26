@@ -1,0 +1,7 @@
+Run: 20260226_032729
+Source: 0
+Model: yolov8n.pt
+Frames: 150
+Avg FPS: 11.63
+Total Dets: 161
+Avg Dets/Frame: 1.07
